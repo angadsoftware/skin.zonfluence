@@ -1,0 +1,13 @@
+[B]1.0.0[/B]
+
+First public release of Zonfluence by ANGAD Software.
+
+- Teal glass look: floating Home dock with focus pill, rounded panels, dialogs, buttons and list highlights, Poppins typeface
+- Home: add-on shelf with up to 7 slots per section, recently added widget rows with fanart, Radio removed, Games renamed Arcade
+- Showcase view for video and music libraries
+- Arcade: console-style dashboard with large rounded game tiles
+- Restyled video OSD with glass dock, rounded buttons and slider
+- Rounded icons, thumbnails and posters throughout
+- Original wallpaper set, icon and wordmark logo
+
+Zonfluence is derived from the Confluence skin by Jezz_X and Team Kodi (GPL-2.0).

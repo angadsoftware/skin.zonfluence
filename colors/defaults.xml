@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<colors>
+	<color name="white">FFF2F6F8</color>
+	<color name="grey">FFB8C4CA</color>
+	<color name="grey2">FF93A3AB</color>
+	<color name="grey3">FF4A5A62</color>
+	<color name="black">FF000000</color>
+	<color name="blue">FF2BD4C0</color>
+	<color name="selected">FFFFB347</color>
+	<color name="invalid">FFFF4D4D</color>
+</colors>

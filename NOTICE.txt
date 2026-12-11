@@ -1,0 +1,10 @@
+Zonfluence
+Copyright (C) ANGAD Software
+
+Zonfluence is a derivative work of the Confluence skin for Kodi,
+copyright Jezz_X and Team Kodi, licensed under the GNU General Public
+License version 2 (see LICENSE.txt). This derivative is distributed
+under the same license and includes its full source.
+
+Poppins typeface: SIL Open Font License 1.1 (see fonts/LICENCE-Poppins.txt).
+Wallpapers, icon and wordmark: original artwork by ANGAD Software.
